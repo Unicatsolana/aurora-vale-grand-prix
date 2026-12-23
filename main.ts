@@ -1,3 +1,15 @@
+// Aurora Vale Grand Prix — entry for best-kart-racer-game-20261222-1600.
+// Eight karts race top-down around the Aurora Vale circuit; the player drives
+// one kart against seven rivals over a full grand-prix run, not a menu demo.
+// The playable build is the static game/ folder beside this file: open
+// game/index.html in a desktop browser, or serve the repo with `node serve.ts`
+// and visit http://localhost:8080 — no network assets are needed to play.
+// screenshots/ holds the cover-first PNG captures the judge sees in the dossier.
+// This entrypoint only hands the entry in: it copies game/ and screenshots/ to
+// the output directory and writes dossier.json via the vendored buildDossier.
+// Local check: MAKEFUN_OUTPUT_DIR=/tmp/kart3fix-out node main.ts, then inspect
+// /tmp/kart3fix-out/dossier.json before any bundle or submission step.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
